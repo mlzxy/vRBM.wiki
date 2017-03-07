@@ -5,3 +5,9 @@
 3. run, collect random number
 
 4. compare 
+
+
+```
+for_matched_result.m
+export_model_to_file.m
+```
